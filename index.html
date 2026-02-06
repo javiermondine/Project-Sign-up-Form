@@ -1,6 +1,9 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'self';">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Sign Up</title>
@@ -15,11 +18,11 @@
     <!-- Left sidebar with background image and logo -->
     <aside class="sidebar">
       <div class="logo-banner">
-        <img src="assets/odin-logo.png" alt="Odin Logo" class="logo-icon">
+        <img loading="lazy" src="assets/odin-logo.png" alt="Odin Logo" class="logo-icon">
         <h1 class="logo-text">ODIN</h1>
       </div>
       <p class="photo-credit">
-        Photo by <a href="https://unsplash.com/@haliewestphoto" target="_blank">Halie West</a> on <a href="https://unsplash.com" target="_blank">Unsplash</a>
+        Photo by <a href="https://unsplash.com/@haliewestphoto" target="_blank" rel="noopener noreferrer">Halie West</a> on <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">Unsplash</a>
       </p>
     </aside>
 
